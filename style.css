@@ -1,0 +1,131 @@
+/* Element or tag selector */
+p{
+    text-align: left;
+    color:blueviolet;
+}
+/* class selector */
+.btn{
+    background-color: green;
+    padding: 10px;
+}
+/* id selector */
+#main-header{
+    text-align: center;
+    background-color: grey;
+}
+/*  universal selctor*/
+*{
+    margin: 0;
+    padding:0;
+    
+}
+
+/* Attribute selector */
+
+[target] {
+    color:chocolate;
+}
+/* attribute value selector */
+[type= "text"] {
+    border: 2px solid yellow;
+}
+
+/*Attribute value contain selector  */
+
+[href*="instagram"]{
+    color:rgb(65, 255, 84);
+}
+
+/* pseduo elements */
+
+.new-btn{
+    padding:10px;
+  
+}
+
+.new-btn:hover{
+    background-color:crimson;
+    color:#fff;
+}
+.new-btn:active{
+    background-color: rgb(8, 127, 127);
+}
+.new-btn:focus{
+    outline: 2px solid yellow;
+}
+/* structural based pseduo class selectors */
+ul li:first-child{
+    background-color: aqua;
+}
+ol li:first-child{
+    background-color: rgb(145, 155, 155);
+}
+li:nth-child(even){
+    background-color: blueviolet;
+}
+li:nth-child(odd){
+    background-color: rgb(176, 176, 21);
+}
+input:not([type="submit"]){
+    border:3px solid yellowgreen;
+}
+input:disabled {
+    background-color: blue;
+}
+
+/* pseduo element selector */
+/* p::before{
+    content : "Start:";
+    color: red;
+}
+p::after{
+    content: "End.";
+    color:red;
+} */
+button::before{
+    content: "End.";
+    color:red;
+}
+#para::first-line{
+    font-weight:bold;
+    color:yellow;
+}
+
+#para::first-letter{
+    font-size:2em;
+    color:rgb(255, 39, 1);
+}
+
+::selection{
+    background-color: red;
+    color:black;
+}
+/* 
+div p{
+    color:crimson;
+} */
+
+div > p{
+    color:green;
+}
+
+h1 + p{
+    margin-top: 10px;
+}
+
+/* group selector */
+
+h1, p {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+:root{
+    --main-background-color:blue;
+}
+#main-div
+ {
+    background-color: var(--main-background-color);
+}
+.red-color{
+    color:red;
+}
